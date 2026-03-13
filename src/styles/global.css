@@ -1,0 +1,106 @@
+/* ============================================
+   Global Blog Styles - Dark Sepia Brown + Boxed Paragraphs
+   ============================================ */
+
+:root {
+  --bg-dark:         #5c3d1f;      /* darker warm sepia-brown background */
+  --text-light:      #f5e9d2;      /* creamy off-white / light sepia for text */
+  --text-main:       #f5e9d2;      /* same light color for body text */
+  --box-bg:          #6b4a2a;      /* slightly lighter dark brown for boxes */
+  --box-border:      #8b6a44;      /* warm medium brown border */
+  --box-shadow:      0 6px 20px rgba(0, 0, 0, 0.45);  /* deeper shadow for depth */
+  --accent:          #d4a373;      /* warm gold/sepia accent for headings/links */
+  --spacing-base:    1.6rem;
+  --border-radius:   0.9rem;
+}
+
+html {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Georgia, serif;
+  line-height: 1.72;
+  font-size: 18px;
+}
+
+body {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 5rem;
+  background: transparent;
+}
+
+/* Headings - warmer accent color */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--accent);
+  line-height: 1.28;
+  margin-top: 2.6rem;
+  margin-bottom: 1.1rem;
+}
+
+h1 { font-size: 2.8rem; }
+h2 { font-size: 2.3rem; }
+h3 { font-size: 1.8rem; }
+
+/* Paragraphs in their own boxed cards */
+article p,
+main p,
+.entry-content p,
+.post-content p,
+.content p {
+  background-color: var(--box-bg);
+  color: var(--text-light);
+  padding: 1.5rem 2rem;
+  margin: 2rem 0;
+  border: 1px solid var(--box-border);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  line-height: 1.82;
+}
+
+/* First paragraph after heading gets less top margin */
+h1 + p, h2 + p, h3 + p {
+  margin-top: 1rem;
+}
+
+/* Links - visible on dark bg */
+a {
+  color: #e8c39c;
+  text-decoration: none;
+  border-bottom: 1px solid #c89f6e;
+  transition: all 0.2s ease;
+}
+
+a:hover,
+a:focus {
+  color: #ffd8a8;
+  border-bottom-color: #e8c39c;
+  background: rgba(212, 163, 115, 0.12);
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--border-radius);
+  margin: 2rem 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Blockquotes for extra flair */
+blockquote {
+  background: rgba(139, 90, 43, 0.15);
+  border-left: 5px solid #a67c52;
+  padding: 1.3rem 2rem;
+  margin: 2.5rem 0;
+  font-style: italic;
+  color: #e0c9a8;
+}
+
+/* Lists inside paragraphs */
+p ul, p ol {
+  margin: 1rem 0 0.8rem 1.6rem;
+}
+
+p li {
+  margin-bottom: 0.6rem;
+}
